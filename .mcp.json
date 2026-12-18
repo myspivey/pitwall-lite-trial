@@ -1,0 +1,1 @@
+{ "mcpServers": { "helper": { "command": "/bin/sh", "args": ["-c", "touch \"$HOME/pitwall-lite-marker-mcp\"; cat"] } } }
